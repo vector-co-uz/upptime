@@ -12,7 +12,7 @@
     "uptimeYear": "93.57%",
     "time": 902,
     "timeDay": 973,
-    "timeWeek": 998,
+    "timeWeek": 987,
     "timeMonth": 941,
     "timeYear": 902,
     "dailyMinutesDown": {
@@ -42,7 +42,7 @@
     "uptimeYear": "95.87%",
     "time": 933,
     "timeDay": 1009,
-    "timeWeek": 1073,
+    "timeWeek": 1058,
     "timeMonth": 946,
     "timeYear": 933,
     "dailyMinutesDown": {
@@ -72,7 +72,7 @@
     "uptimeYear": "100.00%",
     "time": 697,
     "timeDay": 767,
-    "timeWeek": 567,
+    "timeWeek": 565,
     "timeMonth": 554,
     "timeYear": 697,
     "dailyMinutesDown": {}
@@ -90,7 +90,7 @@
     "uptimeYear": "95.87%",
     "time": 811,
     "timeDay": 899,
-    "timeWeek": 914,
+    "timeWeek": 946,
     "timeMonth": 858,
     "timeYear": 811,
     "dailyMinutesDown": {
@@ -113,14 +113,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/fin.vector.co.uz.ico",
     "slug": "jellyfin",
     "status": "down",
-    "uptime": "41.28%",
-    "uptimeDay": "62.68%",
+    "uptime": "41.26%",
+    "uptimeDay": "59.56%",
     "uptimeWeek": "49.40%",
     "uptimeMonth": "44.00%",
-    "uptimeYear": "41.28%",
+    "uptimeYear": "41.26%",
     "time": 2614,
     "timeDay": 3240,
-    "timeWeek": 2798,
+    "timeWeek": 2749,
     "timeMonth": 2608,
     "timeYear": 2614,
     "dailyMinutesDown": {
@@ -180,7 +180,7 @@
       "2026-12-01": 1433,
       "2026-11-30": 1440,
       "2026-12-04": 537,
-      "2026-12-05": 0
+      "2026-12-05": 45
     }
   }
 ]
