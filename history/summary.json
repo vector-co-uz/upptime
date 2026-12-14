@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/ha.vector.co.uz.ico",
     "slug": "homeassistant",
     "status": "up",
-    "uptime": "94.43%",
+    "uptime": "94.44%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.73%",
-    "uptimeYear": "94.43%",
+    "uptimeYear": "94.44%",
     "time": 908,
     "timeDay": 1323,
     "timeWeek": 984,
@@ -113,11 +113,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/fin.vector.co.uz.ico",
     "slug": "jellyfin",
     "status": "down",
-    "uptime": "42.76%",
-    "uptimeDay": "99.99%",
+    "uptime": "42.75%",
+    "uptimeDay": "97.20%",
     "uptimeWeek": "52.12%",
     "uptimeMonth": "48.84%",
-    "uptimeYear": "42.76%",
+    "uptimeYear": "42.75%",
     "time": 2666,
     "timeDay": 3697,
     "timeWeek": 3209,
@@ -188,7 +188,7 @@
       "2026-12-10": 943,
       "2026-12-12": 736,
       "2026-12-11": 774,
-      "2026-12-14": 0
+      "2026-12-14": 40
     }
   }
 ]
